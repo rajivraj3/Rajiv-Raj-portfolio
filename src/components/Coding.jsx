@@ -1,18 +1,15 @@
 import { motion } from 'framer-motion'
-import { SiGeeksforgeeks, SiLeetcode } from 'react-icons/si'
 
 const codingProfiles = [
   {
     title: 'LeetCode',
     href: 'https://leetcode.com/u/DivRajiv312/',
-    icon: SiLeetcode,
-    color: '#FFA116',
+    image: '/images/leetcode-wordmark.png',
   },
   {
     title: 'GeeksforGeeks',
     href: 'https://www.geeksforgeeks.org/profile/rajivraj123',
-    icon: SiGeeksforgeeks,
-    color: '#2F8D46',
+    image: '/images/geeksforgeeks-wordmark.png',
   },
 ]
 
@@ -32,8 +29,6 @@ export default function Coding() {
 
         <div className="mx-auto grid max-w-4xl gap-5 sm:grid-cols-2">
           {codingProfiles.map((item, index) => {
-            const Icon = item.icon
-
             return (
               <motion.a
                 key={item.href}
@@ -47,8 +42,11 @@ export default function Coding() {
                 transition={{ duration: 0.4, delay: index * 0.07 }}
                 className="flex min-h-40 items-center justify-center gap-4 rounded-3xl border border-white/10 bg-slate-900/70 p-6 text-white backdrop-blur-sm transition hover:-translate-y-1 hover:border-cyan-400/40 hover:shadow-[0_0_35px_rgba(34,211,238,0.12)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
               >
-                <Icon aria-hidden="true" size={40} style={{ color: item.color }} />
-                <span className="text-xl font-semibold">{item.title}</span>
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  className="h-auto w-56 max-w-full object-contain"
+                />
               </motion.a>
             )
           })}
