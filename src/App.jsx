@@ -3,6 +3,7 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
 import Skills from './components/Skills'
+import Coding from './components/Coding'
 import Projects from './components/Projects'
 import Education from './components/Education'
 import Certifications from './components/Certifications'
@@ -11,7 +12,7 @@ import Services from './components/Services'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 
-const sectionIds = ['home', 'about', 'skills', 'projects', 'certifications', 'education', 'contact']
+const sectionIds = ['home', 'about', 'skills', 'coding', 'projects', 'certifications', 'education', 'contact']
 
 function App() {
   const [activeSection, setActiveSection] = useState('home')
@@ -47,6 +48,7 @@ function App() {
         <Hero />
         <About />
         <Skills />
+        <Coding />
         <Projects />
         <Certifications />
         <Education />
